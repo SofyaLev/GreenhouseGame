@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="965" viewBox="0 0 1080 965">
+<rect width="1080" height="965" fill="white"/>
+<text x="540" y="35" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Распределение дневного расхода</text>
+<polyline points="380,139 380,176" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,176 375,166 385,166" fill="black" stroke="black"/>
+<polyline points="380,244 380,281" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,281 375,271 385,271" fill="black" stroke="black"/>
+<polyline points="380,349 380,387" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,387 375,377 385,377" fill="black" stroke="black"/>
+<polyline points="380,473 380,516" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,516 375,506 385,506" fill="black" stroke="black"/>
+<text x="409" y="494" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Да</text>
+<polyline points="562,430 850,430 850,516" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="850,516 845,506 855,506" fill="black" stroke="black"/>
+<text x="706" y="416" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Нет</text>
+<polyline points="380,584 380,631" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,631 375,621 385,621" fill="black" stroke="black"/>
+<polyline points="850,584 850,665 562,665" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="562,665 572,660 572,670" fill="black" stroke="black"/>
+<polyline points="380,699 380,736" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,736 375,726 385,726" fill="black" stroke="black"/>
+<polyline points="380,804 380,841" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,841 375,831 385,831" fill="black" stroke="black"/>
+<rect x="275" y="71" width="210" height="68" rx="30" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="105" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Начало</text>
+<polygon points="216,176 562,176 544,244 198,244" fill="white" stroke="black"/>
+<text x="380" y="199" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Ввод расхода q и параметров</text>
+<text x="380" y="222" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">двух культур</text>
+<rect x="198" y="281" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="304" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Вычислить стационарный</text>
+<text x="380" y="327" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">кандидат x*</text>
+<polygon points="380,387 562,430 380,473 198,430" fill="white" stroke="black"/>
+<text x="380" y="430" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">0 ≤ x* ≤ q?</text>
+<rect x="668" y="516" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="850" y="539" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Взять ближайшую границу</text>
+<text x="850" y="562" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">0 или q</text>
+<rect x="198" y="516" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="550" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Принять x = x*</text>
+<rect x="198" y="631" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="654" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Вычислить полив q − x</text>
+<text x="380" y="677" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">и общий урожай</text>
+<polygon points="216,736 562,736 544,804 198,804" fill="white" stroke="black"/>
+<text x="380" y="770" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Вывод x, q − x и урожая</text>
+<rect x="275" y="841" width="210" height="68" rx="30" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="875" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Конец</text>
+</svg>
