@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="930" viewBox="0 0 1080 930">
+<rect width="1080" height="930" fill="white"/>
+<text x="540" y="35" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Расчет плана полива</text>
+<polyline points="380,139 380,176" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,176 375,166 385,166" fill="black" stroke="black"/>
+<polyline points="380,244 380,281" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,281 375,271 385,271" fill="black" stroke="black"/>
+<polyline points="380,349 380,386" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,386 375,376 385,376" fill="black" stroke="black"/>
+<polyline points="380,454 380,491" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,491 375,481 385,481" fill="black" stroke="black"/>
+<polyline points="380,559 380,596" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,596 375,586 385,586" fill="black" stroke="black"/>
+<polyline points="380,664 380,701" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,701 375,691 385,691" fill="black" stroke="black"/>
+<polyline points="380,769 380,806" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,806 375,796 385,796" fill="black" stroke="black"/>
+<rect x="275" y="71" width="210" height="68" rx="30" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="105" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Начало</text>
+<polygon points="216,176 562,176 544,244 198,244" fill="white" stroke="black"/>
+<text x="380" y="199" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Ввод запаса, прогноза и норм</text>
+<text x="380" y="222" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Ввод параметров культур</text>
+<rect x="198" y="281" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M210 281V349" stroke="black" stroke-width="2"/>
+<path d="M550 281V349" stroke="black" stroke-width="2"/>
+<text x="380" y="304" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Лагранж для расходов от 0 до B</text>
+<text x="380" y="327" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Таблица максимального урожая</text>
+<rect x="198" y="386" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M210 386V454" stroke="black" stroke-width="2"/>
+<path d="M550 386V454" stroke="black" stroke-width="2"/>
+<text x="380" y="420" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Беллман до контрольной точки</text>
+<rect x="198" y="491" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="514" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Извлечь расход для текущего</text>
+<text x="380" y="537" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">дня и остатка</text>
+<rect x="198" y="596" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<path d="M210 596V664" stroke="black" stroke-width="2"/>
+<path d="M550 596V664" stroke="black" stroke-width="2"/>
+<text x="380" y="619" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Восстановить распределение</text>
+<text x="380" y="642" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">воды методом Лагранжа</text>
+<polygon points="216,701 562,701 544,769 198,769" fill="white" stroke="black"/>
+<text x="380" y="724" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Вывод расхода, распределения</text>
+<text x="380" y="747" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">и оценки плана</text>
+<rect x="275" y="806" width="210" height="68" rx="30" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="840" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Конец</text>
+</svg>
