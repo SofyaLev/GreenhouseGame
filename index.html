@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Теплица: браузерная игра о поливе, урожае и планировании">
+<meta name="theme-color" content="#f3f1e7">
+<title>Теплица</title>
+<style>
+  :root { color-scheme: light; font: 100%/1.55 system-ui, sans-serif; color: #20392f; background: #f3f1e7 }
+  * { box-sizing: border-box }
+  body { margin: 0 }
+  main { width: min(100% - 2rem, 68rem); margin: clamp(1rem, 6vw, 5rem) auto }
+  .hero { display: grid; grid-template-columns: 1fr 1.14fr; align-items: center; overflow: hidden; border: 1px solid #d8dfcf; border-radius: 1.25rem; background: #fffdf5 }
+  .copy { padding: clamp(1.4rem, 5vw, 3.5rem) }
+  h1 { margin: 0 0 .7rem; font-size: clamp(2.75rem, 6vw, 5rem); line-height: 1.06; letter-spacing: -.06em }
+  p { margin: 0 0 1.55rem; max-width: 34ch }
+  img { display: block; width: 100%; aspect-ratio: 1.35; height: 100%; object-fit: cover; image-rendering: pixelated }
+  .play { display: inline-block; border-radius: .65rem; padding: .75rem 1.2rem; background: #2e6448; color: #fff; font-weight: 650; text-decoration: none }
+  .play:hover { background: #234e38 }
+  footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 1.5rem; padding: 1.25rem .3rem }
+  footer a { color: #315c49; text-underline-offset: .2em }
+  a:focus-visible { outline: 3px solid #3b8298; outline-offset: 4px }
+  @media (max-width: 680px) { .hero { grid-template-columns: 1fr } img { height: auto; aspect-ratio: 1.8 } }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="copy">
+      <h1 id="title">Теплица</h1>
+      <p>Распредели воду между томатами и базиликом, выполни дневной минимум и продержись до следующего испытания.</p>
+      <a class="play" href="./greenhouse/">Играть в «Теплицу»</a>
+    </div>
+    <img src="./greenhouse-cover.png" alt="Пиксельная теплица с грядками томатов и базилика и голубым баком для воды" width="1586" height="992">
+  </section>
+  <footer>
+    <a href="https://github.com/SofyaLev/GreenhouseGame">Репозиторий и документация</a>
+    <a href="./snake_game/">Играть в «Змейку»</a>
+  </footer>
+</main>
+</body>
+</html>
