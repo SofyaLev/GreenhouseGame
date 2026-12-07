@@ -1,52 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="950" viewBox="0 0 1080 950">
-<rect width="1080" height="950" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1035" viewBox="0 0 1080 1035">
+<rect width="1080" height="1035" fill="white"/>
 <text x="540" y="35" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Обратный расчет по схеме Беллмана</text>
-<polyline points="380,139 380,176" fill="none" stroke="black" stroke-width="2"/>
-<polygon points="380,176 375,166 385,166" fill="black" stroke="black"/>
-<polyline points="380,244 380,281" fill="none" stroke="black" stroke-width="2"/>
-<polygon points="380,281 375,271 385,271" fill="black" stroke="black"/>
-<polyline points="380,349 380,387" fill="none" stroke="black" stroke-width="2"/>
+<polyline points="380,134 380,156" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,156 375,146 385,146" fill="black" stroke="black"/>
+<polyline points="380,224 380,256" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,256 375,246 385,246" fill="black" stroke="black"/>
+<polyline points="380,324 380,387" fill="none" stroke="black" stroke-width="2"/>
 <polygon points="380,387 375,377 385,377" fill="black" stroke="black"/>
-<polyline points="380,473 380,511" fill="none" stroke="black" stroke-width="2"/>
-<polygon points="380,511 375,501 385,501" fill="black" stroke="black"/>
-<text x="409" y="492" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Да</text>
-<polyline points="380,579 380,616" fill="none" stroke="black" stroke-width="2"/>
-<polygon points="380,616 375,606 385,606" fill="black" stroke="black"/>
-<polyline points="380,684 380,721" fill="none" stroke="black" stroke-width="2"/>
-<polygon points="380,721 375,711 385,711" fill="black" stroke="black"/>
-<polyline points="380,789 380,826" fill="none" stroke="black" stroke-width="2"/>
-<polygon points="380,826 375,816 385,816" fill="black" stroke="black"/>
-<polyline points="198,860 85,860 85,430 198,430" fill="none" stroke="black" stroke-width="2"/>
+<polyline points="562,430 668,430" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="668,430 658,435 658,425" fill="black" stroke="black"/>
+<text x="615" y="416" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Нет</text>
+<polyline points="850,464 850,501" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="850,501 845,491 855,491" fill="black" stroke="black"/>
+<polyline points="380,473 380,501" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,501 375,491 385,491" fill="black" stroke="black"/>
+<text x="409" y="487" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Да</text>
+<polyline points="380,569 380,592" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,592 375,582 385,582" fill="black" stroke="black"/>
+<polyline points="380,678 380,697" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,697 375,687 385,687" fill="black" stroke="black"/>
+<text x="409" y="687" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Да</text>
+<polyline points="562,635 680,635 680,635 688,635" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="688,635 678,640 678,630" fill="black" stroke="black"/>
+<text x="621" y="621" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Нет</text>
+<polyline points="380,783 380,811" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,811 375,801 385,801" fill="black" stroke="black"/>
+<text x="409" y="797" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Да</text>
+<polyline points="562,740 650,740 650,945 562,945" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="562,945 572,940 572,950" fill="black" stroke="black"/>
+<text x="606" y="726" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Нет</text>
+<polyline points="380,879 380,911" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="380,911 375,901 385,901" fill="black" stroke="black"/>
+<polyline points="198,945 145,945 145,635 198,635" fill="none" stroke="black" stroke-width="2"/>
+<polygon points="198,635 188,640 188,630" fill="black" stroke="black"/>
+<polyline points="1052,635 1065,635 1065,1005 45,1005 45,430 198,430" fill="none" stroke="black" stroke-width="2"/>
 <polygon points="198,430 188,435 188,425" fill="black" stroke="black"/>
-<polyline points="562,430 850,430 850,511" fill="none" stroke="black" stroke-width="2"/>
-<polygon points="850,511 845,501 855,501" fill="black" stroke="black"/>
-<text x="706" y="416" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Нет</text>
-<polyline points="850,579 850,616" fill="none" stroke="black" stroke-width="2"/>
-<polygon points="850,616 845,606 855,606" fill="black" stroke="black"/>
-<rect x="275" y="71" width="210" height="68" rx="30" fill="white" stroke="black" stroke-width="2"/>
-<text x="380" y="105" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Начало</text>
-<polygon points="216,176 562,176 544,244 198,244" fill="white" stroke="black"/>
-<text x="380" y="199" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Ввод прогноза, запаса и потерь</text>
-<text x="380" y="222" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Таблица максимального урожая</text>
-<rect x="198" y="281" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
-<text x="380" y="304" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Проверить данные и задать</text>
-<text x="380" y="327" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">граничные оценки (0, запас)</text>
+<rect x="275" y="66" width="210" height="68" rx="30" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="100" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Начало</text>
+<polygon points="216,156 562,156 544,224 198,224" fill="white" stroke="black"/>
+<text x="380" y="179" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Ввести запас, прогноз, потери</text>
+<text x="380" y="202" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">и функцию дневного урожая</text>
+<rect x="198" y="256" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="279" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Проверить вход и задать</text>
+<text x="380" y="302" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">граничные оценки (0, запас)</text>
 <polygon points="380,387 562,430 380,473 198,430" fill="white" stroke="black"/>
 <text x="380" y="430" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Остались состояния?</text>
-<rect x="198" y="511" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
-<text x="380" y="534" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Выбрать следующее состояние</text>
-<text x="380" y="557" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">дни от последнего к первому</text>
-<rect x="198" y="616" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
-<text x="380" y="639" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Перебрать допустимые расходы</text>
-<text x="380" y="662" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">пропустить ходы с недобором</text>
-<rect x="198" y="721" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
-<text x="380" y="744" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Оценить погодные переходы</text>
-<text x="380" y="767" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">сравнить пары оценок</text>
-<rect x="198" y="826" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
-<text x="380" y="849" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Сохранить лучший расход</text>
-<text x="380" y="872" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">и оценку для состояния</text>
-<polygon points="686,511 1032,511 1014,579 668,579" fill="white" stroke="black"/>
-<text x="850" y="545" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Вывод таблицы решений</text>
-<rect x="745" y="616" width="210" height="68" rx="30" fill="white" stroke="black" stroke-width="2"/>
-<text x="850" y="650" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Конец</text>
+<polygon points="686,396 1032,396 1014,464 668,464" fill="white" stroke="black"/>
+<text x="850" y="430" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Вывести таблицу решений</text>
+<rect x="745" y="501" width="210" height="68" rx="30" fill="white" stroke="black" stroke-width="2"/>
+<text x="850" y="535" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Конец</text>
+<rect x="198" y="501" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="524" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Взять день и запас s</text>
+<text x="380" y="547" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Лучшая оценка (0, 0), q = 0</text>
+<polygon points="380,592 562,635 380,678 198,635" fill="white" stroke="black"/>
+<text x="380" y="635" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">q ≤ s?</text>
+<polygon points="380,697 562,740 380,783 198,740" fill="white" stroke="black"/>
+<text x="380" y="740" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Урожай не ниже нормы?</text>
+<rect x="198" y="811" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="834" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Оценить погодные переходы</text>
+<text x="380" y="857" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Обновить лучшее решение</text>
+<rect x="198" y="911" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="380" y="945" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Увеличить q на 1</text>
+<rect x="688" y="601" width="364" height="68" rx="0" fill="white" stroke="black" stroke-width="2"/>
+<text x="870" y="624" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Записать лучшее решение</text>
+<text x="870" y="647" text-anchor="middle" dominant-baseline="central" font-family="Arial,sans-serif" font-size="19">Перейти к новому состоянию</text>
 </svg>
